@@ -1,0 +1,10 @@
+{
+  "raw": {
+    "city_guess_balanced_accuracy": 0.9918,
+    "std": 0.0009
+  },
+  "per_city_normalised": {
+    "city_guess_balanced_accuracy": 0.9999,
+    "std": 0.0001
+  }
+}

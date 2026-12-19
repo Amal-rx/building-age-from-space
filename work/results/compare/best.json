@@ -1,0 +1,13 @@
+{
+  "method": "LightGBM+Smooth(r=180m)",
+  "variant": "raw",
+  "macro_f1": 0.6326,
+  "std": 0.0341,
+  "accuracy": 0.6432,
+  "f1_c1": 0.5586,
+  "f1_c2": 0.666,
+  "f1_c3": 0.6031,
+  "f1_c4": 0.7028,
+  "n": 25.0,
+  "error_rate": 0.3568
+}

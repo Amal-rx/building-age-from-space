@@ -1,0 +1,6 @@
+{
+  "raw_60_features": 0.9927,
+  "region_normalised": 0.9999,
+  "MLP_features_no_adversary": 0.8649,
+  "DANN_features": 0.8326
+}

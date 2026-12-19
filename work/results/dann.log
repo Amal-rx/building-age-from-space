@@ -1,0 +1,29 @@
+device=cuda; tuned XGBoost params {'n_estimators': 500, 'learning_rate': 0.08, 'max_depth': 8, 'min_child_weight': 3.0, 'subsample': 0.8, 'colsample_bytree': 1.0, 'reg_lambda': 10.0, 'gamma': 1.0}; smoothing r=6px
+city detector balanced accuracy (50% = gap closed): {'raw_60_features': '99.3%', 'region_normalised': '100.0%', 'MLP_features_no_adversary': '86.5%', 'DANN_features': '83.3%'}
+seed 1/3 fold 1/5   297s  DANN=0.588  MLP (no adversary)=0.584  XGBoost (tuned)=0.585  XGBoost + DANN=0.595  DANN + Smooth=0.602  MLP (no adversary) + Smooth=0.606  XGBoost (tuned) + Smooth=0.606  XGBoost + DANN + Smooth=0.615
+seed 1/3 fold 2/5   373s  DANN=0.606  MLP (no adversary)=0.605  XGBoost (tuned)=0.599  XGBoost + DANN=0.618  DANN + Smooth=0.632  MLP (no adversary) + Smooth=0.628  XGBoost (tuned) + Smooth=0.630  XGBoost + DANN + Smooth=0.642
+seed 1/3 fold 3/5   635s  DANN=0.592  MLP (no adversary)=0.595  XGBoost (tuned)=0.594  XGBoost + DANN=0.606  DANN + Smooth=0.617  MLP (no adversary) + Smooth=0.620  XGBoost (tuned) + Smooth=0.627  XGBoost + DANN + Smooth=0.635
+seed 1/3 fold 4/5   925s  DANN=0.633  MLP (no adversary)=0.626  XGBoost (tuned)=0.642  XGBoost + DANN=0.651  DANN + Smooth=0.651  MLP (no adversary) + Smooth=0.645  XGBoost (tuned) + Smooth=0.677  XGBoost + DANN + Smooth=0.679
+seed 1/3 fold 5/5  1246s  DANN=0.609  MLP (no adversary)=0.597  XGBoost (tuned)=0.622  XGBoost + DANN=0.630  DANN + Smooth=0.632  MLP (no adversary) + Smooth=0.624  XGBoost (tuned) + Smooth=0.644  XGBoost + DANN + Smooth=0.650
+seed 2/3 fold 1/5  1545s  DANN=0.592  MLP (no adversary)=0.593  XGBoost (tuned)=0.585  XGBoost + DANN=0.597  DANN + Smooth=0.609  MLP (no adversary) + Smooth=0.606  XGBoost (tuned) + Smooth=0.603  XGBoost + DANN + Smooth=0.612
+seed 2/3 fold 2/5  1838s  DANN=0.575  MLP (no adversary)=0.575  XGBoost (tuned)=0.564  XGBoost + DANN=0.580  DANN + Smooth=0.584  MLP (no adversary) + Smooth=0.588  XGBoost (tuned) + Smooth=0.581  XGBoost + DANN + Smooth=0.593
+seed 2/3 fold 3/5  1879s  DANN=0.632  MLP (no adversary)=0.635  XGBoost (tuned)=0.652  XGBoost + DANN=0.652  DANN + Smooth=0.652  MLP (no adversary) + Smooth=0.660  XGBoost (tuned) + Smooth=0.679  XGBoost + DANN + Smooth=0.677
+seed 2/3 fold 4/5  1918s  DANN=0.640  MLP (no adversary)=0.644  XGBoost (tuned)=0.643  XGBoost + DANN=0.656  DANN + Smooth=0.673  MLP (no adversary) + Smooth=0.676  XGBoost (tuned) + Smooth=0.676  XGBoost + DANN + Smooth=0.685
+seed 2/3 fold 5/5  1958s  DANN=0.573  MLP (no adversary)=0.583  XGBoost (tuned)=0.572  XGBoost + DANN=0.587  DANN + Smooth=0.603  MLP (no adversary) + Smooth=0.611  XGBoost (tuned) + Smooth=0.609  XGBoost + DANN + Smooth=0.621
+seed 3/3 fold 1/5  1998s  DANN=0.559  MLP (no adversary)=0.564  XGBoost (tuned)=0.557  XGBoost + DANN=0.567  DANN + Smooth=0.575  MLP (no adversary) + Smooth=0.576  XGBoost (tuned) + Smooth=0.571  XGBoost + DANN + Smooth=0.583
+seed 3/3 fold 2/5  2038s  DANN=0.641  MLP (no adversary)=0.650  XGBoost (tuned)=0.620  XGBoost + DANN=0.647  DANN + Smooth=0.662  MLP (no adversary) + Smooth=0.670  XGBoost (tuned) + Smooth=0.651  XGBoost + DANN + Smooth=0.671
+seed 3/3 fold 3/5  2077s  DANN=0.593  MLP (no adversary)=0.590  XGBoost (tuned)=0.593  XGBoost + DANN=0.601  DANN + Smooth=0.604  MLP (no adversary) + Smooth=0.608  XGBoost (tuned) + Smooth=0.614  XGBoost + DANN + Smooth=0.615
+seed 3/3 fold 4/5  2117s  DANN=0.636  MLP (no adversary)=0.625  XGBoost (tuned)=0.621  XGBoost + DANN=0.642  DANN + Smooth=0.659  MLP (no adversary) + Smooth=0.650  XGBoost (tuned) + Smooth=0.644  XGBoost + DANN + Smooth=0.667
+seed 3/3 fold 5/5  2155s  DANN=0.626  MLP (no adversary)=0.633  XGBoost (tuned)=0.626  XGBoost + DANN=0.641  DANN + Smooth=0.662  MLP (no adversary) + Smooth=0.670  XGBoost (tuned) + Smooth=0.661  XGBoost + DANN + Smooth=0.672
+
+                             macro_f1     std  accuracy   f1_c1   f1_c2   f1_c3   f1_c4  error_rate
+method                                                                                             
+XGBoost + DANN + Smooth        0.6412  0.0334    0.6476  0.5724  0.6628  0.6200  0.7095      0.3524
+XGBoost (tuned) + Smooth       0.6315  0.0342    0.6406  0.5575  0.6595  0.6058  0.7031      0.3594
+MLP (no adversary) + Smooth    0.6292  0.0313    0.6325  0.5632  0.6390  0.6127  0.7019      0.3675
+DANN + Smooth                  0.6278  0.0310    0.6309  0.5617  0.6374  0.6113  0.7007      0.3691
+XGBoost + DANN                 0.6181  0.0294    0.6226  0.5460  0.6314  0.6061  0.6888      0.3774
+MLP (no adversary)             0.6066  0.0269    0.6083  0.5396  0.6082  0.5974  0.6811      0.3917
+DANN                           0.6064  0.0270    0.6079  0.5399  0.6077  0.5984  0.6797      0.3921
+XGBoost (tuned)                0.6050  0.0299    0.6114  0.5297  0.6234  0.5857  0.6810      0.3886
+total 2155s

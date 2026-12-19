@@ -1,0 +1,17 @@
+{
+  "model": "RandomForest baseline (Madrid only)",
+  "cv": "RepeatedStratifiedKFold 5x5",
+  "macro_f1_mean": 0.6281,
+  "macro_f1_std": 0.0044,
+  "ci95_approx": [
+    0.6196,
+    0.6367
+  ],
+  "per_class_f1_mean": {
+    "1": 0.5605,
+    "2": 0.648,
+    "3": 0.6031,
+    "4": 0.7009
+  },
+  "official_baseline": "0.618 \u00b1 0.004"
+}

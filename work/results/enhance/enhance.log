@@ -1,0 +1,11 @@
+﻿kept: ['X_madrid', 'feature_names', 'pixel_ids_madrid', 'y_madrid'] | dropped (unused): ['X_amsterdam', 'feat_groups', 'pixel_ids_amsterdam', 'scaler', 'y_amsterdam']
+parquet rows 3,172,765; matched to feature pixels 2,482,989
+pixels without any valid year: 0; median valid years 41
+dev (61106, 60); temporal 123; context 153; features built in 32s; device cuda
+labels within +-2 years of a class boundary: 20.7%; median coverage 0.46
+rep 0 fold 1/5   395s  base=0.616  pick=0.622  both=0.653  best=LGBM +both + CNN 0.666
+rep 0 fold 2/5   525s  base=0.628  pick=0.641  both=0.656  best=LGBM +both + 3 MLPs + CNN 0.671
+rep 0 fold 3/5   655s  base=0.671  pick=0.680  both=0.698  best=LGBM +both + 3 MLPs + CNN 0.707
+rep 0 fold 4/5   784s  base=0.621  pick=0.639  both=0.654  best=LGBM +both + CNN 0.673
+rep 0 fold 5/5   913s  base=0.624  pick=0.635  both=0.656  best=LGBM +both + 3 MLPs + CNN 0.675
+rep 1 fold 1/5  1046s  base=0.670  pick=0.681  both=0.697  best=LGBM +both + 3 MLPs + CNN 0.715

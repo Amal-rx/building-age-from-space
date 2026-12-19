@@ -1,0 +1,58 @@
+kept: ['X_madrid', 'feature_names', 'pixel_ids_madrid', 'y_madrid'] | dropped (unused): ['X_amsterdam', 'feat_groups', 'pixel_ids_amsterdam', 'scaler', 'y_amsterdam']
+Development set (lockbox excluded): X (61106, 60), 106 spatial blocks of ~2 km
+rep 1/5 fold 1/5    113s  best this fold: Ensemble+Smooth(r=90m) [raw] 0.617
+rep 1/5 fold 2/5    230s  best this fold: LightGBM+Smooth(r=90m) [raw] 0.634
+rep 1/5 fold 3/5    343s  best this fold: LightGBM+Smooth(r=90m) [regionnorm] 0.677
+rep 1/5 fold 4/5    431s  best this fold: LightGBM+Smooth(r=180m) [raw] 0.622
+rep 1/5 fold 5/5    509s  best this fold: LightGBM+Smooth(r=90m) [raw] 0.630
+rep 2/5 fold 1/5    615s  best this fold: Ensemble+Smooth(r=90m) [raw] 0.678
+rep 2/5 fold 2/5    727s  best this fold: Ensemble+Smooth(r=180m) [raw] 0.617
+rep 2/5 fold 3/5    844s  best this fold: LightGBM+Smooth(r=180m) [regionnorm] 0.634
+rep 2/5 fold 4/5    967s  best this fold: LightGBM+Smooth(r=180m) [regionnorm] 0.608
+rep 2/5 fold 5/5   1084s  best this fold: LightGBM+Smooth(r=180m) [regionnorm] 0.666
+rep 3/5 fold 1/5   1202s  best this fold: LightGBM+Smooth(r=180m) [raw] 0.622
+rep 3/5 fold 2/5   1319s  best this fold: LightGBM+Smooth(r=90m) [raw] 0.612
+rep 3/5 fold 3/5   1434s  best this fold: LightGBM+Smooth(r=90m) [raw] 0.614
+rep 3/5 fold 4/5   1580s  best this fold: LightGBM+Smooth(r=90m) [raw] 0.646
+rep 3/5 fold 5/5   1714s  best this fold: Ensemble+Smooth(r=180m) [raw] 0.690
+rep 4/5 fold 1/5   1855s  best this fold: LightGBM+Smooth(r=180m) [raw] 0.683
+rep 4/5 fold 2/5   1995s  best this fold: LightGBM+Smooth(r=180m) [regionnorm] 0.663
+rep 4/5 fold 3/5   2129s  best this fold: LightGBM+Smooth(r=180m) [raw] 0.582
+rep 4/5 fold 4/5   2271s  best this fold: Ensemble+Smooth(r=90m) [regionnorm] 0.649
+rep 4/5 fold 5/5   2413s  best this fold: Ensemble+Smooth(r=180m) [raw] 0.588
+rep 5/5 fold 1/5   2558s  best this fold: LightGBM+Smooth(r=180m) [raw] 0.598
+rep 5/5 fold 2/5   2704s  best this fold: LightGBM+Smooth(r=90m) [raw] 0.564
+rep 5/5 fold 3/5   2853s  best this fold: Ensemble+Smooth(r=90m) [raw] 0.653
+rep 5/5 fold 4/5   3004s  best this fold: LightGBM+Smooth(r=180m) [raw] 0.639
+rep 5/5 fold 5/5   3145s  best this fold: Ensemble+Smooth(r=180m) [raw] 0.696
+
+                                    macro_f1     std  accuracy   f1_c1   f1_c2   f1_c3   f1_c4   n  error_rate
+method                  variant                                                                               
+LightGBM+Smooth(r=180m) raw           0.6326  0.0341    0.6432  0.5586  0.6660  0.6031  0.7028  25      0.3568
+LightGBM+Smooth(r=90m)  raw           0.6323  0.0324    0.6424  0.5566  0.6643  0.6054  0.7027  25      0.3576
+Ensemble+Smooth(r=90m)  raw           0.6308  0.0353    0.6415  0.5618  0.6643  0.5942  0.7030  25      0.3585
+Ensemble+Smooth(r=180m) raw           0.6303  0.0359    0.6414  0.5647  0.6650  0.5894  0.7024  25      0.3586
+LightGBM+Smooth(r=180m) regionnorm    0.6298  0.0344    0.6391  0.5565  0.6616  0.5984  0.7027  25      0.3609
+LightGBM+Smooth(r=300m) raw           0.6292  0.0346    0.6400  0.5581  0.6637  0.5959  0.6990  25      0.3600
+LightGBM+Smooth(r=90m)  regionnorm    0.6287  0.0331    0.6375  0.5533  0.6588  0.6000  0.7027  25      0.3625
+Ensemble+Smooth(r=90m)  regionnorm    0.6278  0.0363    0.6379  0.5561  0.6607  0.5913  0.7030  25      0.3621
+Ensemble+Smooth(r=180m) regionnorm    0.6275  0.0374    0.6381  0.5584  0.6620  0.5871  0.7025  25      0.3619
+LightGBM+Smooth(r=300m) regionnorm    0.6271  0.0345    0.6366  0.5562  0.6598  0.5920  0.7002  25      0.3634
+Ensemble+Smooth(r=300m) raw           0.6264  0.0368    0.6380  0.5630  0.6630  0.5818  0.6977  25      0.3620
+                        regionnorm    0.6235  0.0376    0.6345  0.5570  0.6596  0.5789  0.6982  25      0.3655
+Ensemble                raw           0.6121  0.0312    0.6213  0.5401  0.6412  0.5807  0.6863  25      0.3787
+                        regionnorm    0.6090  0.0331    0.6176  0.5354  0.6376  0.5784  0.6848  25      0.3824
+LightGBM                raw           0.6081  0.0282    0.6162  0.5322  0.6331  0.5849  0.6822  25      0.3838
+                        regionnorm    0.6040  0.0303    0.6109  0.5284  0.6274  0.5798  0.6805  25      0.3891
+RandomForest            raw           0.5931  0.0313    0.6015  0.5303  0.6195  0.5525  0.6702  25      0.3985
+                        regionnorm    0.5900  0.0320    0.5976  0.5257  0.6162  0.5487  0.6693  25      0.4024
+ExtraTrees              raw           0.5851  0.0362    0.6071  0.4864  0.6492  0.5343  0.6705  25      0.3929
+                        regionnorm    0.5817  0.0356    0.6029  0.4815  0.6451  0.5314  0.6689  25      0.3971
+LogisticReg             raw           0.5782  0.0257    0.5760  0.5356  0.5457  0.5594  0.6721  25      0.4240
+LDA-kNN                 raw           0.5725  0.0355    0.5915  0.4714  0.6311  0.5347  0.6529  25      0.4085
+LogisticReg             regionnorm    0.5700  0.0307    0.5685  0.5236  0.5448  0.5541  0.6574  25      0.4315
+LDA-Prototype           raw           0.5697  0.0328    0.5668  0.5248  0.5459  0.5454  0.6630  25      0.4332
+                        regionnorm    0.5439  0.0382    0.5422  0.4829  0.5247  0.5284  0.6397  25      0.4578
+LDA-kNN                 regionnorm    0.5403  0.0425    0.5573  0.4415  0.5892  0.5035  0.6272  25      0.4427
+
+Best: LightGBM+Smooth(r=180m) [raw]  total 3146s

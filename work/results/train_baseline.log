@@ -1,0 +1,49 @@
+﻿Kept keys: ['X_madrid', 'feature_names', 'pixel_ids_madrid', 'y_madrid']
+Dropped (not used): ['X_amsterdam', 'feat_groups', 'pixel_ids_amsterdam', 'scaler', 'y_amsterdam']
+X_madrid (76263, 60), y_madrid (76263,), classes [1, 2, 3, 4]
+NaN in X: 0
+Duplicate feature rows in X_madrid: 0
+  fit  1/25: macro-F1 0.6277  (19s)
+  fit  2/25: macro-F1 0.6363  (40s)
+  fit  3/25: macro-F1 0.6295  (61s)
+  fit  4/25: macro-F1 0.6235  (82s)
+  fit  5/25: macro-F1 0.6231  (103s)
+  fit  6/25: macro-F1 0.6220  (124s)
+  fit  7/25: macro-F1 0.6328  (145s)
+  fit  8/25: macro-F1 0.6307  (166s)
+  fit  9/25: macro-F1 0.6286  (187s)
+  fit 10/25: macro-F1 0.6245  (209s)
+  fit 11/25: macro-F1 0.6235  (231s)
+  fit 12/25: macro-F1 0.6351  (253s)
+  fit 13/25: macro-F1 0.6272  (274s)
+  fit 14/25: macro-F1 0.6346  (296s)
+  fit 15/25: macro-F1 0.6239  (317s)
+  fit 16/25: macro-F1 0.6298  (339s)
+  fit 17/25: macro-F1 0.6299  (373s)
+  fit 18/25: macro-F1 0.6205  (493s)
+  fit 19/25: macro-F1 0.6284  (612s)
+  fit 20/25: macro-F1 0.6268  (734s)
+  fit 21/25: macro-F1 0.6319  (854s)
+  fit 22/25: macro-F1 0.6292  (974s)
+  fit 23/25: macro-F1 0.6334  (1094s)
+  fit 24/25: macro-F1 0.6267  (1213s)
+  fit 25/25: macro-F1 0.6237  (1334s)
+{
+  "model": "RandomForest baseline (Madrid only)",
+  "cv": "RepeatedStratifiedKFold 5x5",
+  "macro_f1_mean": 0.6281,
+  "macro_f1_std": 0.0044,
+  "ci95_approx": [
+    0.6196,
+    0.6367
+  ],
+  "per_class_f1_mean": {
+    "1": 0.5605,
+    "2": 0.648,
+    "3": 0.6031,
+    "4": 0.7009
+  },
+  "official_baseline": "0.618 \u00b1 0.004"
+}
+Fitting final model on all of Madrid ...
+Saved <repo>\work\models\model1_rf_baseline.joblib  total 1544s

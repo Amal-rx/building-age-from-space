@@ -1,0 +1,26 @@
+﻿kept: ['X_madrid', 'feature_names', 'pixel_ids_madrid', 'y_madrid'] | dropped (unused): ['X_amsterdam', 'feat_groups', 'pixel_ids_amsterdam', 'scaler', 'y_amsterdam']
+dev (61106, 60) - the 60 notebook features, unchanged
+rep 0 fold 1/5   176s  pick=0.622  best=LGBM + 3 MLPs + Smooth 0.625  class weights [0.75, 1.0, 1.05, 0.85]
+rep 0 fold 2/5   343s  pick=0.641  best=pick + learned smoothing (logistic) 0.656  class weights [0.8, 1.0, 1.0, 0.85]
+rep 0 fold 3/5   687s  pick=0.680  best=pick + class re-weighting 0.687  class weights [0.85, 1.0, 1.05, 0.85]
+rep 0 fold 4/5  1041s  pick=0.639  best=3 MLPs + learned (logistic+boosted avg) 0.645  class weights [0.8, 1.0, 1.05, 0.95]
+rep 0 fold 5/5  1377s  pick=0.635  best=3 MLPs + learned smoothing (logistic) 0.640  class weights [1.0, 1.1, 1.05, 0.9]
+rep 1 fold 1/5  1599s  pick=0.681  best=3 MLPs + learned (logistic+boosted avg) 0.687  class weights [0.8, 1.1, 1.05, 0.9]
+rep 1 fold 2/5  1732s  pick=0.621  best=pick + class re-weighting 0.624  class weights [0.95, 1.05, 1.0, 0.9]
+rep 1 fold 3/5  1910s  pick=0.648  best=LGBM + 3 MLPs + Smooth 0.650  class weights [0.9, 1.0, 1.0, 1.0]
+rep 1 fold 4/5  2005s  pick=0.627  best=3 MLPs + learned (logistic+boosted avg) 0.629  class weights [0.8, 0.95, 0.95, 0.9]
+rep 1 fold 5/5  2226s  pick=0.664  best=pick + class re-weighting 0.668  class weights [0.9, 1.0, 1.0, 0.9]
+
+                                         macro_f1     std   f1_c1   f1_c2   f1_c3   f1_c4  gain_vs_pick  gain_std  wins   n
+method                                                                                                                     
+pick + class re-weighting                  0.6476  0.0238  0.5785  0.6797  0.6247  0.7074        0.0016    0.0028     8  10
+LGBM + 3 MLPs + Smooth                     0.6469  0.0221  0.5858  0.6689  0.6225  0.7105        0.0010    0.0020     6  10
+3 MLPs + learned (logistic+boosted avg)    0.6468  0.0238  0.5924  0.6578  0.6305  0.7063        0.0008    0.0067     6  10
+3 MLPs + learned smoothing (logistic)      0.6466  0.0227  0.5941  0.6570  0.6292  0.7062        0.0007    0.0063     6  10
+LGBM + 1 MLP + Smooth (= current pick)     0.6459  0.0222  0.5845  0.6682  0.6207  0.7103        0.0000    0.0000     0  10
+pick + learned smoothing (logistic)        0.6457  0.0223  0.5931  0.6562  0.6273  0.7064       -0.0002    0.0071     5  10
+pick + two-pass Smooth                     0.6447  0.0228  0.5935  0.6721  0.6075  0.7056       -0.0013    0.0033     4  10
+3 MLPs + learned smoothing (boosted)       0.6411  0.0251  0.5853  0.6503  0.6275  0.7015       -0.0048    0.0077     2  10
+pick + learned smoothing (boosted)         0.6409  0.0248  0.5854  0.6493  0.6266  0.7024       -0.0050    0.0078     2  10
+LGBM + Smooth                              0.6327  0.0236  0.5694  0.6623  0.6002  0.6989       -0.0132    0.0052     0  10
+total 2226s
